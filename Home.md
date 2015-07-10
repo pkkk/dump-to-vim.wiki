@@ -17,3 +17,7 @@ Just copy dump_to_vim.py to Terminator's plugins directory (e.g. in Debian/Ubunt
 # Usage
 * Replaces Terminator's standard search
 * Press Ctrl-Shift-F (default shortcut for search assumed) and new Vim terminal will appear in split pane right to your terminal
+
+### Screenshots
+![screenshot_htop](https://github.com/pkkk/dump-to-vim/blob/master/screenshots/terminator_dumptovim_htop.png)
+![screenshot_ssh](https://github.com/pkkk/dump-to-vim/blob/master/screenshots/terminator_dumptovim_ssh.png)
